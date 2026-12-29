@@ -1,0 +1,12 @@
+<resources>
+    <string name="device_mirror">本地镜像</string>
+    <string name="device_switch_camera">切换摄像头</string>
+    <string name="device_use_front">切换到前置摄像头</string>
+    <string name="device_use_rear">切换到后置摄像头</string>
+    <string name="device_microphone_volume">麦克风音量</string>
+    <string name="device_speaker_volume">扬声器音量</string>
+    <string name="beauty_smooth">磨皮</string>
+    <string name="beauty_whiteness">美白</string>
+    <string name="beauty_ruddy">红润</string>
+    <string name="beauty_reset">重置</string>
+</resources>

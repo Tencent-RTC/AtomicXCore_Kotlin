@@ -1,0 +1,35 @@
+<resources>
+    <string name="barrage_input">请输入评论</string>
+    <string name="barrage_send">发送</string>
+    <string name="barrage_sending">发送中…</string>
+    <string name="barrage_muted">当前无法发送评论，已被禁言。</string>
+    <string name="barrage_invalid_text">请输入 1 至 200 个字符的评论。</string>
+    <string name="barrage_failed">发送评论失败（%1$d）：%2$s</string>
+    <string name="barrage_comment">%1$s：%2$s</string>
+    <string name="like_send">点赞</string>
+    <string name="like_pending">点赞（待发送 %1$d）</string>
+    <string name="like_total">点赞总数 %1$,d</string>
+    <string name="like_received">最近点赞：%1$s</string>
+    <string name="like_unknown">收到点赞</string>
+    <string name="like_failed">点赞失败（%1$d）：%2$s</string>
+    <string name="gift_host">开播收礼</string>
+    <string name="gift_host_title">主播收礼</string>
+    <string name="gift_join">进房送礼</string>
+    <string name="gift_or">或</string>
+    <string name="gift_language">zh-CN</string>
+    <string name="gift_loading">正在加载礼物…</string>
+    <string name="gift_catalog_failed">加载礼物失败（%1$d）：%2$s</string>
+    <string name="gift_disabled">当前直播间已关闭礼物功能。</string>
+    <string name="gift_empty">暂无可用礼物。</string>
+    <string name="gift_select">选择礼物</string>
+    <string name="gift_item">%1$s（%2$,d 金币）</string>
+    <string name="gift_option">%1$s · %2$s</string>
+    <string name="gift_selected">礼物：%1$s</string>
+    <string name="gift_send">送给主播 1 个</string>
+    <string name="gift_sending">发送中…</string>
+    <string name="gift_sent">已向主播送出 %1$s。</string>
+    <string name="gift_failed">送礼失败（%1$d）：%2$s</string>
+    <string name="gift_waiting">等待观众送礼…</string>
+    <string name="gift_received">%1$s 送出 %2$s × %3$,d</string>
+    <string name="gift_unknown">观众</string>
+</resources>

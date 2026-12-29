@@ -1,0 +1,12 @@
+<resources>
+    <string name="device_mirror">Mirror preview</string>
+    <string name="device_switch_camera">Switch camera</string>
+    <string name="device_use_front">Switch to front camera</string>
+    <string name="device_use_rear">Switch to rear camera</string>
+    <string name="device_microphone_volume">Microphone volume</string>
+    <string name="device_speaker_volume">Speaker volume</string>
+    <string name="beauty_smooth">Smoothing</string>
+    <string name="beauty_whiteness">Whitening</string>
+    <string name="beauty_ruddy">Rosy skin</string>
+    <string name="beauty_reset">Reset</string>
+</resources>
