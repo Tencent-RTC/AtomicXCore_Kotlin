@@ -1,0 +1,22 @@
+# Android Studio and local SDK settings
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Gradle, Kotlin and native build outputs
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Local signing files
+*.jks
+*.keystore
+*.p12
+key.properties
+keystore.properties
+signing.properties
