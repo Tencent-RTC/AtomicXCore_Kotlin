@@ -1,0 +1,34 @@
+<resources>
+    <string name="guest_apply">申请连麦</string>
+    <string name="guest_sending">正在申请…</string>
+    <string name="guest_cancel">取消申请</string>
+    <string name="guest_waiting">等待主播审批…</string>
+    <string name="guest_cancelling">正在取消…</string>
+    <string name="guest_connecting">连麦中…</string>
+    <string name="guest_leave">下麦</string>
+    <string name="guest_leaving">正在下麦…</string>
+    <string name="guest_rejected">主播已拒绝连麦申请。</string>
+    <string name="guest_timeout">连麦申请超时。</string>
+    <string name="guest_already">已在麦上。</string>
+    <string name="guest_removed">主播已断开连麦。</string>
+    <string name="management_configuring">正在设置连麦…</string>
+    <string name="management_layout">切换布局</string>
+    <string name="management_requests">连麦申请</string>
+    <string name="management_request_count">连麦申请（%1$d）</string>
+    <string name="management_members">连麦成员</string>
+    <string name="management_member_count">连麦成员（%1$d）</string>
+    <string name="management_accept">同意</string>
+    <string name="management_reject">拒绝</string>
+    <string name="management_mute">禁麦</string>
+    <string name="management_unlock">解禁</string>
+    <string name="management_remove">断开连麦</string>
+    <string name="management_disconnect_all">全部断开</string>
+    <string name="management_confirm_all">确认断开与这 %1$d 位观众的连麦？</string>
+    <string name="management_confirm_remove">确认断开与 %1$s 的连麦？</string>
+    <string name="management_full">当前席位已满，仍可拒绝申请。</string>
+    <string name="management_capacity">该布局最多支持 %1$d 位连麦观众，请先移出部分成员。</string>
+    <string name="layout_dynamic">动态</string>
+    <string name="layout_float">悬浮</string>
+    <string name="layout_column">固定</string>
+    <string name="layout_grid">九宫格</string>
+</resources>

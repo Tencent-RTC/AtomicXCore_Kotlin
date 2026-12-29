@@ -1,0 +1,36 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/muted"
+        style="@style/FormText"
+        android:text="@string/barrage_muted"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/draft"
+            style="@style/Field"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:hint="@string/barrage_input"
+            android:imeOptions="actionSend"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/send"
+            style="@style/Submit"
+            android:layout_width="wrap_content"
+            android:layout_marginStart="8dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="@string/barrage_send" />
+    </LinearLayout>
+</LinearLayout>

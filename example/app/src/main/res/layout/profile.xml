@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:orientation="vertical"
+        android:paddingLeft="24dp" android:paddingRight="24dp" android:paddingTop="40dp" android:paddingBottom="28dp">
+        <TextView style="@style/Heading" android:textSize="28sp" android:text="@string/profile_heading" />
+        <TextView style="@style/FormText" android:layout_marginTop="18dp" android:text="@string/profile_subtitle" />
+        <ImageView android:id="@+id/avatar" android:layout_width="120dp" android:layout_height="120dp"
+            android:layout_marginTop="30dp" android:layout_gravity="center_horizontal" android:padding="3dp"
+            android:contentDescription="@string/profile_avatar" />
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="64dp"
+            android:layout_marginTop="26dp" android:contentDescription="@string/profile_avatar_hint">
+            <LinearLayout android:id="@+id/options" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:padding="2dp" android:orientation="horizontal" />
+        </HorizontalScrollView>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="26dp" android:gravity="center_vertical">
+            <EditText android:id="@+id/nickname" android:autofillHints="personName" style="@style/Field" android:layout_width="0dp"
+                android:layout_weight="1" android:hint="@string/profile_nickname_placeholder" android:imeOptions="actionDone" />
+            <ImageButton android:id="@+id/random" android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_marginStart="10dp" android:src="@drawable/dice"
+                android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/profile_random_nickname" />
+        </LinearLayout>
+        <Button android:id="@+id/submit" style="@style/Submit" android:layout_marginTop="22dp" android:text="@string/profile_complete" />
+        <TextView android:id="@+id/error" style="@style/ErrorText" />
+    </LinearLayout>
+</ScrollView>

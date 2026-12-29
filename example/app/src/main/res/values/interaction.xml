@@ -1,0 +1,35 @@
+<resources>
+    <string name="barrage_input">Enter a comment</string>
+    <string name="barrage_send">Send</string>
+    <string name="barrage_sending">Sending…</string>
+    <string name="barrage_muted">Comments are disabled for you in this room.</string>
+    <string name="barrage_invalid_text">Enter a comment of 1 to 200 characters.</string>
+    <string name="barrage_failed">Could not send the comment (%1$d): %2$s</string>
+    <string name="barrage_comment">%1$s: %2$s</string>
+    <string name="like_send">Like</string>
+    <string name="like_pending">Like (pending: %1$d)</string>
+    <string name="like_total">Likes: %1$,d</string>
+    <string name="like_received">Latest like from %1$s</string>
+    <string name="like_unknown">Received a like</string>
+    <string name="like_failed">Could not send likes (%1$d): %2$s</string>
+    <string name="gift_host">Go live to receive gifts</string>
+    <string name="gift_host_title">Receive gifts</string>
+    <string name="gift_join">Join to send gifts</string>
+    <string name="gift_or">or</string>
+    <string name="gift_language">en</string>
+    <string name="gift_loading">Loading gifts…</string>
+    <string name="gift_catalog_failed">Could not load gifts (%1$d): %2$s</string>
+    <string name="gift_disabled">Gifts are disabled in this room.</string>
+    <string name="gift_empty">No gifts available.</string>
+    <string name="gift_select">Choose a gift</string>
+    <string name="gift_item">%1$s (coins: %2$,d)</string>
+    <string name="gift_option">%1$s · %2$s</string>
+    <string name="gift_selected">Gift: %1$s</string>
+    <string name="gift_send">Send one to the host</string>
+    <string name="gift_sending">Sending…</string>
+    <string name="gift_sent">Sent %1$s to the host.</string>
+    <string name="gift_failed">Could not send gift (%1$d): %2$s</string>
+    <string name="gift_waiting">Waiting for gifts…</string>
+    <string name="gift_received">%1$s sent %2$s × %3$,d</string>
+    <string name="gift_unknown">Viewer</string>
+</resources>

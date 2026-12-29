@@ -1,0 +1,21 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:orientation="vertical"
+        android:paddingLeft="24dp" android:paddingRight="24dp" android:paddingTop="64dp" android:paddingBottom="28dp">
+        <TextView style="@style/Heading" android:text="@string/login_app_title" />
+        <TextView style="@style/FormText" android:text="@string/login_subtitle" android:layout_marginTop="14dp" />
+        <com.google.android.material.textfield.TextInputLayout
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="52dp" app:boxBackgroundMode="none"
+            app:hintEnabled="false" app:endIconMode="clear_text">
+            <EditText android:id="@+id/userId" android:autofillHints="username" style="@style/Field"
+                android:hint="@string/login_user_id_placeholder" android:imeOptions="actionGo" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/FormText" android:layout_marginTop="14dp" android:textSize="13sp"
+            android:text="@string/login_test_signature_hint" />
+        <Button android:id="@+id/submit" style="@style/Submit" android:layout_marginTop="28dp" android:text="@string/login_sign_in" />
+        <TextView android:id="@+id/error" style="@style/ErrorText" />
+    </LinearLayout>
+</ScrollView>

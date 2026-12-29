@@ -1,0 +1,34 @@
+<resources>
+    <string name="guest_apply">Request to join live</string>
+    <string name="guest_sending">Sending request…</string>
+    <string name="guest_cancel">Cancel request</string>
+    <string name="guest_waiting">Waiting for host approval…</string>
+    <string name="guest_cancelling">Canceling request…</string>
+    <string name="guest_connecting">Connecting…</string>
+    <string name="guest_leave">Leave seat</string>
+    <string name="guest_leaving">Leaving seat…</string>
+    <string name="guest_rejected">The host declined your request.</string>
+    <string name="guest_timeout">The request timed out.</string>
+    <string name="guest_already">You already have a seat.</string>
+    <string name="guest_removed">The host ended your guest session.</string>
+    <string name="management_configuring">Setting up guest requests…</string>
+    <string name="management_layout">Layout</string>
+    <string name="management_requests">Guest requests</string>
+    <string name="management_request_count">Guest requests (%1$d)</string>
+    <string name="management_members">Connected guests</string>
+    <string name="management_member_count">Connected guests (%1$d)</string>
+    <string name="management_accept">Accept</string>
+    <string name="management_reject">Decline</string>
+    <string name="management_mute">Mute microphone</string>
+    <string name="management_unlock">Allow microphone</string>
+    <string name="management_remove">Disconnect</string>
+    <string name="management_disconnect_all">Disconnect all</string>
+    <string name="management_confirm_all">Disconnect all selected guests (%1$d)?</string>
+    <string name="management_confirm_remove">Disconnect %1$s from this stream?</string>
+    <string name="management_full">All seats are full. You can still decline requests.</string>
+    <string name="management_capacity">Guest limit for this layout: %1$d. Disconnect some guests first.</string>
+    <string name="layout_dynamic">Dynamic grid</string>
+    <string name="layout_float">Floating</string>
+    <string name="layout_column">Fixed columns</string>
+    <string name="layout_grid">Fixed grid</string>
+</resources>

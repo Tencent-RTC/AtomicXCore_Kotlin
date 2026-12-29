@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/host"
+        style="@style/Submit"
+        android:text="@string/gift_host" />
+
+    <TextView
+        style="@style/FormText"
+        android:padding="12dp"
+        android:text="@string/gift_or" />
+</LinearLayout>

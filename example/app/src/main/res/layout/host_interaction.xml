@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/targetRoom"
+        style="@style/Field"
+        android:layout_marginTop="8dp"
+        android:hint="@string/co_host_target"
+        android:imeOptions="actionGo"
+        android:importantForAutofill="no" />
+
+    <TextView
+        android:id="@+id/hostStatus"
+        style="@style/FormText"
+        android:layout_marginTop="8dp"
+        android:accessibilityLiveRegion="polite"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/hostActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" />
+</LinearLayout>
